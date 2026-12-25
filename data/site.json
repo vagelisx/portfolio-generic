@@ -1,0 +1,27 @@
+{
+  "name": "Clara Lindholm",
+  "monogram": "CL",
+  "role": "Product Designer & Independent Builder",
+  "location": "Copenhagen / Remote",
+  "availability": "Available for select collaborations",
+  "headline": "Thoughtful digital products, quiet interfaces, and visual essays.",
+  "intro": "I design and build calm, durable software and editorial websites. This portfolio is a living notebook of selected projects, photography, and process notes.",
+  "aboutTitle": "A bit about my practice",
+  "aboutBody": "Over the past eight years I have partnered with small studios, founders, and cultural institutions to turn complex ideas into clear, tactile interfaces.\n\nI care deeply about typography, generous whitespace, fast-loading pages, and tools that respect people's attention. When I am not at a desk, I shoot medium-format film and collect architectural monographs.\n\nEvery project, post, and image on this site can be updated directly from the built-in Admin studio—no rebuild or code edits required.",
+  "skills": [
+    "Interface Design",
+    "Design Systems",
+    "Creative Direction",
+    "HTML / CSS / JS",
+    "Prototyping",
+    "Editorial Photography"
+  ],
+  "email": "hello@example.com",
+  "social": {
+    "github": "https://github.com",
+    "linkedin": "https://linkedin.com",
+    "instagram": "https://instagram.com",
+    "x": ""
+  },
+  "footerNote": "Built with plain HTML, CSS, and JavaScript."
+}

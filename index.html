@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <meta name="description" content="Minimal visual portfolio with horizontal paper-roll categories and image folders." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body class="gallery-home-body">
+  <!-- Main 3-Category Canvas -->
+  <div class="home-canvas" id="home-canvas">
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./">
+          <span class="brand-mark" id="brand-mark">CL</span>
+          <span id="brand-name">Clara Lindholm</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="#categories">Categories</a>
+          <a class="nav-link hide-mobile" href="#about">About</a>
+          <a class="nav-link hide-mobile" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="categories-hero" id="categories">
+        <div class="container categories-hero-inner">
+          <div class="gallery-intro-row fade-up">
+            <div>
+              <p class="section-eyebrow" id="hero-role">Visual Archive &amp; Portfolio</p>
+              <h1 class="gallery-headline" id="hero-headline">
+                Select a collection to unroll.
+              </h1>
+            </div>
+            <p class="gallery-hint">
+              Click any category image to roll it open horizontally across the page. Click the left 5% margin to roll it back.
+            </p>
+          </div>
+
+          <!-- The 3 Category Image Panels -->
+          <div class="category-trio" id="category-trio" aria-label="Portfolio categories">
+            <div class="trio-loading">Loading collections…</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-text">
+              <p class="section-eyebrow">About</p>
+              <h2 class="section-title" id="about-title" style="margin-bottom: 22px;">A bit about my practice</h2>
+              <div id="about-body"></div>
+            </div>
+            <aside class="about-side">
+              <p class="side-label">Focus Areas</p>
+              <div class="chip-list" id="skills-list"></div>
+              <div class="side-detail">
+                <strong>Role</strong>
+                <span id="side-role">—</span>
+              </div>
+              <div class="side-detail" style="margin-top: 14px;">
+                <strong>Based in</strong>
+                <span id="side-location">—</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact-card">
+            <div class="contact-copy">
+              <p class="section-eyebrow">Contact</p>
+              <h2 class="section-title">Have a project in mind?</h2>
+              <p>
+                Feel free to write about collaborations, commissions, or simply to say hello.
+                I usually reply within a couple of days.
+              </p>
+            </div>
+            <div class="contact-actions">
+              <div class="email-row">
+                <a class="btn btn-primary" id="email-link" href="mailto:hello@example.com">Send an email</a>
+                <button class="btn btn-secondary" type="button" id="copy-email-btn">Copy address</button>
+              </div>
+              <div class="social-links" id="social-links"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span id="footer-copy">&copy; 2026</span>
+        <div class="footer-links">
+          <span id="footer-note"></span>
+          </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Horizontal Right-to-Left Paper Roll Stage (95% sheet + 5% left rollback strip) -->
+  <div class="roll-stage" id="roll-stage" aria-hidden="true">
+    <!-- Left 5% strip: click anywhere here to roll the sheet back -->
+    <button
+      type="button"
+      class="roll-back-strip"
+      id="roll-back-strip"
+      aria-label="Click to roll back to categories"
+      title="Click to roll back"
+    >
+      <span class="roll-back-label">&larr; Back</span>
+    </button>
+
+    <!-- Right 95% rolling paper sheet -->
+    <div class="paper-sheet" id="paper-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <!-- Subtle tactile curled-paper leading edge -->
+      <div class="paper-edge-curl" aria-hidden="true"></div>
+
+      <!-- Primary Category Layer -->
+      <div class="sheet-layer sheet-layer-root" id="sheet-root-layer">
+        <div class="sheet-topbar">
+          <div class="sheet-breadcrumb" id="sheet-breadcrumb">
+            <button type="button" class="crumb-btn" id="crumb-home-btn">Categories</button>
+            <span class="crumb-sep">/</span>
+            <span class="crumb-current" id="crumb-category"></span>
+          </div>
+
+          <div class="sheet-controls">
+            <div class="sheet-filter-pills" id="sheet-filters">
+              <button type="button" class="filter-pill active" data-filter="all">All</button>
+              <button type="button" class="filter-pill" data-filter="folder">Folders</button>
+              <button type="button" class="filter-pill" data-filter="image">Images</button>
+            </div>
+            <span class="sheet-esc-hint">Click left 5% or Esc to roll back</span>
+          </div>
+        </div>
+
+        <div class="sheet-scroll" id="sheet-root-scroll">
+          <div class="sheet-inner">
+            <div class="sheet-header">
+              <p class="section-eyebrow" id="sheet-index">01 &mdash; Collection</p>
+              <h2 class="sheet-title" id="sheet-title"></h2>
+              <p class="sheet-desc" id="sheet-desc"></p>
+              <div class="sheet-stats" id="sheet-stats"></div>
+            </div>
+
+            <div class="sheet-section" id="folders-section" hidden>
+              <h3 class="sheet-section-title">Folders</h3>
+              <div class="folder-grid" id="folder-grid"></div>
+            </div>
+
+            <div class="sheet-section" id="images-section" hidden>
+              <h3 class="sheet-section-title" id="images-section-title">Images</h3>
+              <div class="image-grid" id="image-grid"></div>
+            </div>
+
+            <div class="empty-state" id="category-empty" hidden>
+              <p>This category doesn't have any folders or images yet.</p>
+              </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Nested Folder Paper Layer (also rolls horizontally right-to-left) -->
+      <div class="sheet-layer sheet-layer-folder" id="sheet-folder-layer" aria-hidden="true">
+        <div class="paper-edge-curl paper-edge-curl--inner" aria-hidden="true"></div>
+        <div class="sheet-topbar">
+          <div class="sheet-breadcrumb">
+            <button type="button" class="crumb-btn" id="folder-back-btn">&larr; <span id="folder-back-cat-name">Category</span></button>
+            <span class="crumb-sep">/</span>
+            <span class="crumb-current" id="crumb-folder"></span>
+          </div>
+          <div class="sheet-controls">
+            <span class="sheet-esc-hint" id="folder-count-label"></span>
+          </div>
+        </div>
+
+        <div class="sheet-scroll" id="sheet-folder-scroll">
+          <div class="sheet-inner">
+            <div class="sheet-header">
+              <p class="section-eyebrow">Folder</p>
+              <h2 class="sheet-title" id="folder-title"></h2>
+              <p class="sheet-desc" id="folder-desc"></p>
+            </div>
+            <div class="image-grid" id="folder-image-grid"></div>
+            <div class="empty-state" id="folder-empty" hidden>
+              <p>This folder is empty. Upload images from Admin Studio.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-screen Lightbox with Prev / Next -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Close preview">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button" id="lightbox-prev" aria-label="Previous image">&lsaquo;</button>
+    <button class="lightbox-nav lightbox-next" type="button" id="lightbox-next" aria-label="Next image">&rsaquo;</button>
+    <img id="lightbox-img" alt="" />
+    <div class="lightbox-meta">
+      <strong id="lightbox-title"></strong>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+      <span class="lightbox-counter" id="lightbox-counter"></span>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/render.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

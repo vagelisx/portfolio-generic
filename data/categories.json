@@ -1,0 +1,148 @@
+{
+  "categories": [
+    {
+      "id": "cat_architecture",
+      "slug": "architecture",
+      "title": "Architecture",
+      "subtitle": "Light, concrete & quiet spaces",
+      "description": "Photographic studies documenting how daylight moves across raw limestone, curved lime plaster, and restrained architectural volumes.",
+      "coverImage": "./uploads/sample-architecture.jpg",
+      "coverAlt": "Minimalist concrete and plaster courtyard bathed in morning light",
+      "order": 0,
+      "items": [
+        {
+          "id": "fld_copenhagen_light",
+          "type": "folder",
+          "title": "Morning Light Series",
+          "description": "Quiet architectural interiors captured shortly after sunrise in Copenhagen and Malmö.",
+          "coverImage": "./uploads/sample-staircase.jpg",
+          "images": [
+            {
+              "id": "img_arch_1",
+              "url": "./uploads/sample-staircase.jpg",
+              "title": "Curved Limestone Stair",
+              "caption": "Diagonal morning light sweeping across a lime-washed curve."
+            },
+            {
+              "id": "img_arch_2",
+              "url": "./uploads/sample-architecture.jpg",
+              "title": "Courtyard Volume",
+              "caption": "Soft shadow geometry between raw concrete and plaster."
+            }
+          ]
+        },
+        {
+          "id": "img_arch_solo_1",
+          "type": "image",
+          "url": "./uploads/sample-architecture.jpg",
+          "title": "Plaster Archway",
+          "caption": "Unmodified morning daylight on pale mineral walls."
+        },
+        {
+          "id": "img_arch_solo_2",
+          "type": "image",
+          "url": "./uploads/sample-staircase.jpg",
+          "title": "Ascending Curve",
+          "caption": "Detail of stone risers and continuous plaster handrail."
+        }
+      ],
+      "updatedAt": "2026-12-25T00:00:00+00:00"
+    },
+    {
+      "id": "cat_objects",
+      "slug": "objects",
+      "title": "Objects & Still Life",
+      "subtitle": "Tactile materials & studio craft",
+      "description": "Art direction and still-life photography exploring brushed aluminum, stoneware ceramics, linen, and calm everyday tools.",
+      "coverImage": "./uploads/sample-product.jpg",
+      "coverAlt": "Minimalist brushed aluminum and glass desktop audio object on travertine",
+      "order": 1,
+      "items": [
+        {
+          "id": "fld_ceramics_study",
+          "type": "folder",
+          "title": "Studio Shelf Studies",
+          "description": "Matte stoneware, folded linen, and botanical accents in diffused daylight.",
+          "coverImage": "./uploads/sample-shelf.jpg",
+          "images": [
+            {
+              "id": "img_obj_1",
+              "url": "./uploads/sample-shelf.jpg",
+              "title": "Stoneware & Olive Branch",
+              "caption": "Two matte ceramic vessels resting beside folded cream linen."
+            },
+            {
+              "id": "img_obj_2",
+              "url": "./uploads/sample-product.jpg",
+              "title": "Mono Companion",
+              "caption": "Anodized aluminum and smoked glass on pale travertine."
+            }
+          ]
+        },
+        {
+          "id": "img_obj_solo_1",
+          "type": "image",
+          "url": "./uploads/sample-product.jpg",
+          "title": "Travertine Plinth",
+          "caption": "Product direction for a screen-free desktop audio object."
+        },
+        {
+          "id": "img_obj_solo_2",
+          "type": "image",
+          "url": "./uploads/sample-shelf.jpg",
+          "title": "Linen & Clay",
+          "caption": "Quiet morning shelf composition against lime-washed plaster."
+        }
+      ],
+      "updatedAt": "2026-12-25T00:00:00+00:00"
+    },
+    {
+      "id": "cat_workspaces",
+      "slug": "workspaces",
+      "title": "Workspaces & Notes",
+      "subtitle": "Process, notebooks & calm desks",
+      "description": "Behind-the-scenes glimpses of desks, open linen sketchbooks, analog tools, and early creative direction studies.",
+      "coverImage": "./uploads/sample-workspace.jpg",
+      "coverAlt": "Sunlit pale oak designer desk with open linen sketchbook and coffee cup",
+      "order": 2,
+      "items": [
+        {
+          "id": "fld_analog_notes",
+          "type": "folder",
+          "title": "Analog Process",
+          "description": "Paper sketches, brass rulers, and notes gathered before opening a screen.",
+          "coverImage": "./uploads/sample-journal.jpg",
+          "images": [
+            {
+              "id": "img_ws_1",
+              "url": "./uploads/sample-journal.jpg",
+              "title": "Flat-lay Study",
+              "caption": "Cream notebook, camera lens cap, brass ruler, and dried stem."
+            },
+            {
+              "id": "img_ws_2",
+              "url": "./uploads/sample-workspace.jpg",
+              "title": "Morning Desk",
+              "caption": "Open sketchbook with eucalyptus shadow on pale oak."
+            }
+          ]
+        },
+        {
+          "id": "img_ws_solo_1",
+          "type": "image",
+          "url": "./uploads/sample-workspace.jpg",
+          "title": "Quiet Desk",
+          "caption": "Ceramic cup, fountain pen, and blank pages in daylight."
+        },
+        {
+          "id": "img_ws_solo_2",
+          "type": "image",
+          "url": "./uploads/sample-journal.jpg",
+          "title": "Tools on Linen",
+          "caption": "Overhead studio notes arranged on warm off-white fabric."
+        }
+      ],
+      "updatedAt": "2026-12-25T00:00:00+00:00"
+    }
+  ]
+}
